@@ -194,7 +194,7 @@
 }
 
 .campaign-hero {
-  min-height: max(38rem, min(74svh, 58rem));
+  min-height: clamp(28rem, 66svh, 44rem);
 }
 
 .campaign-shade {
@@ -224,7 +224,7 @@
 
 @media (max-width: 48rem) {
   .campaign-hero {
-    min-height: max(34rem, min(78svh, 44rem));
+    min-height: clamp(20rem, 64svh, 34rem);
   }
 
   .campaign-shade {

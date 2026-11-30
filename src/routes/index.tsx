@@ -9,13 +9,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Discover leather goods by LIONS LANE, from bags and small essentials to belts and travel pieces.",
+          "Explore the LIONS LANE collection of considered leather essentials, craftsmanship, and timeless style.",
       },
       { property: "og:title", content: "LIONS LANE | Made to carry. Built to last." },
       {
         property: "og:description",
         content:
-          "A considered collection of leather essentials for wherever the day leads.",
+          "A considered collection of leather essentials, crafted with character for wherever the day leads.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
