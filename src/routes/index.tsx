@@ -1,25 +1,46 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { LionsLanePreview } from "@/components/brand-site/lions-lane-preview";
+import { Hero } from "@/components/brand-site/hero";
+import {
+  BrandIntro,
+  CampaignStory,
+  CarriedStory,
+  CollectionsIndex,
+  CraftSplit,
+  FeaturedBags,
+} from "@/components/brand-site/home-sections";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "LIONS LANE | Made to carry. Built to last." },
+      { title: "LIONS LANE | Leather bags, made to be carried" },
       {
         name: "description",
         content:
-          "Explore the LIONS LANE collection of considered leather essentials, craftsmanship, and timeless style.",
+          "Lions Lane leather bags and small goods: totes, crossbody bags, backpacks, shoulder bags and suede pouches.",
       },
-      { property: "og:title", content: "LIONS LANE | Made to carry. Built to last." },
+      { property: "og:title", content: "LIONS LANE | Leather bags, made to be carried" },
       {
         property: "og:description",
-        content:
-          "A considered collection of leather essentials, crafted with character for wherever the day leads.",
+        content: "A considered range of leather bags and small goods.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  component: LionsLanePreview,
+  component: Home,
 });
+
+function Home() {
+  return (
+    <>
+      <Hero />
+      <BrandIntro />
+      <FeaturedBags />
+      <CollectionsIndex />
+      <CraftSplit />
+      <CampaignStory />
+      <CarriedStory />
+    </>
+  );
+}
