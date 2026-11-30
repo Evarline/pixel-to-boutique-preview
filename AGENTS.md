@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep brand-facing storefront presentation in `src/components/brand-site/` and route composition and metadata in route files, so visual pieces can grow without coupling them to routing.
